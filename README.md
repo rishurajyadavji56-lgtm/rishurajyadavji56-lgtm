@@ -1,54 +1,48 @@
-<!-- Header Banner -->
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:1e293b,100:00f5d4&height=190&section=header&text=RISHUREVER&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Code%20Developer&descAlignY=60&descSize=22" width="100%"/>
+
+<!-- Banner (Replaces assets/banner.svg) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:7c3aed,100:22d3ee&height=180&section=header&text=RISHU%20%C2%B7%20Code%20Developer&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Always+Online+in+TG+%7C+@woxtar&descAlignY=62&descSize=20" alt="RISHU · Code Developer" width="100%">
+
+<br>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=720&lines=Code+Developer+%F0%9F%92%BB;Always+Online+in+TG+%7C+@woxtar+%E2%9A%A1;All+Type+of+Code+Available+%F0%9F%94%A5;My+Famous+App+is+My+Own+YouTube+%F0%9F%9A%80)](https://t.me/woxtar)
+
+![Profile Views](https://komarev.com/ghpvc/?username=rishurever&label=PROFILE+VIEWS&color=7c3aed&style=for-the-badge)
+[![Followers](https://img.shields.io/github/followers/rishurever?label=FOLLOWERS&style=for-the-badge&color=22d3ee&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/rishurever?tab=followers)
+![Status](https://img.shields.io/badge/STATUS-ALWAYS%20ONLINE%20IN%20TG-3fb950?style=for-the-badge&labelColor=0d1117)
+![Protected](https://img.shields.io/badge/PROTECTED%20BY-RISHU-f472b6?style=for-the-badge&logo=shield&logoColor=white&labelColor=0d1117)
+[![Telegram](https://img.shields.io/badge/TELEGRAM-@woxtar-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d1117)](https://t.me/woxtar)
+
 </div>
 
-<!-- Typing Intro -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F5D4&center=true&vCenter=true&width=520&lines=IM+CODE+DEVELOPER;ALWAYS+ONLINE+IN+TG+%7C+@woxtar;ALL+TYPE+OF+CODE+AVAILABLE;MY+FAMOUS+APP+IS+MY+OWN+YOUTUBE" alt="Typing SVG" />
-</p>
+<!-- Divider (Replaces assets/lightline.svg) -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7c3aed,100:0d1117&height=4" width="100%" alt="">
 
-<!-- Quick Badges -->
+<!-- Section Header (Replaces assets/h-about.svg) -->
 <div align="center">
-  <img src="https://img.shields.io/badge/PROFILE-Code%20Developer-00f5d4?style=for-the-badge&labelColor=0d1117" alt="Profile" />
-  <img src="https://img.shields.io/badge/FROM-Code%20Developer-7c3aed?style=for-the-badge&labelColor=0d1117" alt="From" />
-  <a href="https://t.me/woxtar" target="_blank">
-    <img src="https://img.shields.io/badge/TELEGRAM-@woxtar-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
-  </a>
+  <h2>⚡ About Me</h2>
 </div>
 
----
-
-### `~/rishurever.js`
-
+<!-- Code Block (Replaces assets/code.svg) -->
 ```javascript
-const rishurever = {
-  name: "RISHUREVER",
+const rishu = {
+  name: "Rishu (rishurever)",
   profile: "Code Developer",
   from: "Code Developer",
   about: {
     age: 18,
-    origin: "Bihar",
+    location: "Bihar",
     education: "College Student"
   },
-  telegram: "@woxtar",
+  contact: {
+    telegram: "@woxtar",
+    status: "Always Online in TG"
+  },
   works: [
     "IM CODE DEVELOPER",
-    "ALWAYS ONLINE IN TG",
     "ALL TYPE OF CODE AVAILABLE",
-    " MY BROTHER NAME IS SHIVAM",
     "MY FAMOUS APP IS MY OWN YOUTUBE"
   ],
-  message: "THANK YOU"
+  note: "THANK YOU"
 };
-
-function showProfile(dev) {
-  console.log(`Name: ${dev.name}`);
-  console.log(`Profile: ${dev.profile} | From: ${dev.from}`);
-  console.log(`Age: ${dev.about.age} | From: ${dev.about.origin} | Study: ${dev.about.education}`);
-  console.log(`Telegram: ${dev.telegram}`);
-  dev.works.forEach((work) => console.log(`- ${work}`));
-  console.log(dev.message);
-}
-
-showProfile(rishurever);
